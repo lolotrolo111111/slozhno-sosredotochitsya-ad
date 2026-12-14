@@ -5,14 +5,26 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Сложно сосредоточиться</title>
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
-      <nav class="header__theme-menu">
+      <span class="header__rec" aria-hidden="true">REC</span>
+      <nav class="header__theme-menu" aria-label="Тема оформления">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
             <button
+              type="button"
               class="header__theme-menu-button header__theme-menu-button_type_light"
             >
               День
@@ -20,6 +32,7 @@
           </li>
           <li class="header__theme-menu-item">
             <button
+              type="button"
               class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
               disabled
             >
@@ -28,6 +41,7 @@
           </li>
           <li class="header__theme-menu-item">
             <button
+              type="button"
               class="header__theme-menu-button header__theme-menu-button_type_dark"
             >
               Неон
@@ -35,6 +49,92 @@
           </li>
         </ul>
       </nav>
+      <h1 class="page-title header__title" lang="en">no focus</h1>
+      <div class="header__intro title-decor">
+        <p>Что делать, когда не можешь делать ничего</p>
+        <p>Или почему нам так сложно сконцентрироваться, особенно когда очень надо</p>
+      </div>
     </header>
+    <main class="content">
+      <section class="section section_side">
+        <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+        <div class="section__articles">
+          <article class="article">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>
+              Когда задач много, хочется делать их одновременно: ответить на сообщение, дочитать статью и закончить работу.
+              Но внимание не держится на трёх вещах сразу. Мы переключаемся между ними, и после каждого переключения приходится
+              вспоминать, на чём мы остановились. В <a class="article__link" href="https://doi.org/10.1037/0096-1523.27.4.763">экспериментах</a>
+              на переключение между сложными задачами уходило больше времени, чем между простыми.
+            </p>
+          </article>
+          <article class="article">
+            <h3 class="title-decor">Дофамин</h3>
+            <p>
+              От большого дела награду ждёшь долго. От нового сообщения или забавного ролика она приходит сразу.
+              Дофамин участвует в том, как мы учимся <a class="article__link" href="https://pubmed.ncbi.nlm.nih.gov/9054347/">предсказывать награду</a>.
+              Если рука тянется к телефону в середине задачи, дело не обязательно в лени: просто рядом находится занятие,
+              которое обещает дать результат быстрее.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="section section_columns">
+        <h2 class="section__title">Что снижает концентрацию внимания?</h2>
+        <div class="section__articles">
+          <article class="article">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>Когда в работе приходится часто переключаться, часть внимания остаётся на предыдущем деле. Даже короткий ответ в чате способен сбить ход мысли. Попробуйте отвести отдельное время для писем и сообщений, вместо того чтобы открывать каждое уведомление.</p>
+          </article>
+          <article class="article">
+            <h3 class="title-decor">Еда</h3>
+            <p>Если давно не ели, мысли о еде легко отвлекают. Слишком плотный обед тоже не всегда помогает: после него может хотеться отдохнуть. Удобнее начать сложное дело в то время, когда вы уже не голодны, но ещё не клюёте носом.</p>
+          </article>
+          <article class="article">
+            <h3 class="title-decor">Гаджеты</h3>
+            <p>Телефон под рукой легко проверить по привычке, даже когда он молчит. Если он не нужен для работы, уберите его со стола. Сообщения дождутся перерыва, а вам не придётся каждый раз решать, открывать их или нет.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section section_side">
+        <h2 class="section__title">Как концентрироваться лучше, чем золотая рыбка</h2>
+        <div class="section__articles">
+          <h3 class="title-decor">5 простых (на самом деле не очень) советов</h3>
+          <article class="article">
+            <h4 class="title-decor article__tip">Представьте небо и облака</h4>
+            <p>Если внимание уходит в сторону, не спорьте с каждой мыслью. Представьте, что мысли проходят мимо, как облака. Заметьте, что отвлеклись, и спокойно вернитесь к тому, чем занимались.</p>
+          </article>
+          <article class="article">
+            <h4 class="title-decor article__tip">Включите музыку</h4>
+            <p>Для чтения или письма попробуйте негромкую музыку без слов. Она может приглушить разговоры вокруг и не будет конкурировать с текстом. Если замечаете, что слушаете музыку вместо того, чтобы работать, лучше выключить её.</p>
+          </article>
+          <article class="article">
+            <h4 class="title-decor article__tip">Прогуляйтесь</h4>
+            <p>Когда давно сидите над одной задачей, встаньте из-за стола и выйдите ненадолго на улицу. Возвращаясь, запишите первое конкретное действие, с которого продолжите, чтобы снова не тратить время на поиски начала.</p>
+          </article>
+          <article class="article">
+            <h4 class="title-decor article__tip">Хорошо ешьте</h4>
+            <p>Не обязательно искать особый продукт для концентрации. Достаточно помнить про обычный обед и поставить рядом стакан воды, если во время работы вы часто про них забываете.</p>
+          </article>
+          <article class="article">
+            <h4 class="title-decor article__tip">Читайте</h4>
+            <p>Отложите телефон и прочитайте несколько страниц подряд. Не нужно сразу браться за толстый роман. Главное, чтобы вы дали себе время спокойно следить за одной мыслью, не перемежая её уведомлениями.</p>
+          </article>
+        </div>
+      </section>
+      <section class="gallery">
+        <h2 class="title-decor">А можно в картинках?</h2>
+        <ul class="gallery__list">
+          <li class="gallery__item gallery__item_sunset"><img src="./images/sunset.png" alt="Розовый закат над морем и горами" loading="lazy" /></li>
+          <li class="gallery__item gallery__item_ice-cream"><img src="./images/ice-cream.png" alt="Разноцветные шарики мороженого" loading="lazy" /></li>
+          <li class="gallery__item gallery__item_tape"><img src="./images/tape.png" alt="Кассета на фоне разноцветных фигур" loading="lazy" /></li>
+          <li class="gallery__item gallery__item_books"><img src="./images/books.png" alt="Стопка книг и кружка" loading="lazy" /></li>
+          <li class="gallery__item gallery__item_street"><img src="./images/street.png" alt="Улица с домами в сумерках" loading="lazy" /></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="footer decorated-zone">
+      <h2 class="page-title" lang="en">focus</h2>
+    </footer>
   </body>
 </html>
